@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Cristian Lo Giudice
+# Hi, I'm Cristian
 
 ### Senior Software Engineer · Backend & Distributed Systems
 
